@@ -1,0 +1,176 @@
+{
+  "item": {
+    "id": "979814672031",
+    "restype": "watchface",
+    "name": "机械键帽",
+    "description": "把四个时间数字做成键帽，按下去会跟着下沉。八套配色从暗夜黑透到奶油蓝白，每套都有对应的息屏样式。\n\n轻点空格键，在心率、步数、天气温度和今日按键次数之间切换。心率和天气由设备提供，暂无读数时显示短横线。\n\n双击顶部日期栏打开「键盘设置」，点左右箭头换主题，也可以独立开关按键震动和亮屏扫光。点「完成」保存。息屏样式随主题切换。",
+    "preview": [
+      "media/themes-1.gif",
+      "media/themes-2.gif",
+      "media/devices.jpg",
+      "media/aod.jpg",
+      "media/use.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/astrobox-cover.jpg",
+    "author": [
+      {
+        "name": "A_WU",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "机械键帽交流群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=KBiK%2BVDM58VTDj5%2BXlf0a1uFW%2FcQAsYIuOJeFwvf0nbpG8uE84Sw6pRM7XjVVKnY&busi_data=eyJncm91cENvZGUiOiI5MTM1OTUyNzYiLCJ0b2tlbiI6Inh1WEdrdHRmckpTZ1hSUFBsNEs3cnNkVTM1OHNIRWw3QkJJaDJOOUtLS0k5bVI0OE5PZHV2RnZBdFRxWmhtOGUiLCJ1aW4iOiI5MzU0MjA2ODQifQ%3D%3D&data=4hItjYDblOib750xdbPh7b7b5m7ymXQ-kRJ7YwDsTTe-W-gYUm-P6Blz_WJ5eG0Q8OsyshoMTWp6nOf5RUK7QA&svctype=4&tempid=h5_group_info",
+      "icon": "users-three"
+    }
+  ],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-band9-1.0.0-c2.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-pro-1.0.0-c10.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-pro-1.0.0-c10.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-band10-1.0.0-c2.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-band10-1.0.0-c2.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-band10-1.0.0-c2.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-band10-1.0.0-c2.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-rw-1.0.0-c2.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-round466-1.0.0-c4.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-round466-1.0.0-c4.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-round466-1.0.0-c4.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-round466-1.0.0-c4.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/MechanicalKeycaps-round480-1.0.0-c4.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首发八套键帽主题，支持按键反馈、读数切换与息屏样式。"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
